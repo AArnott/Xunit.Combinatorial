@@ -1,7 +1,3 @@
----
-_layout: landing
----
-
 # Overview
 
 Check out our [getting started](docs/getting-started.md) docs.
